@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": "4.1.23",
-  "releaseDate": "2026-11-27T12:33:23.5125924+00:00",
+  "version": "4.1.24",
+  "releaseDate": "2026-11-30T12:04:31.2439744+00:00",
   "minimumSupportedVersion": "3.0.0",
-  "installerUrl": "https://github.com/ofmrmatte/MLDDS-Releases/releases/download/v4.1.23/MLDDS-4.1.23-Setup.exe",
-  "sha256": "d39c618edf9d6261682f5c3332cead556a9ee6c0b4687cef7be2a952619a4f51",
-  "signature": "wWvX7ImTaIT88gpSkK3tGJ7lfs2O40I3SKmpFyG63dQSnWqTtYQRIz7SwJsXG5CizzsBR1gYcUtfDU4sfCytVA==",
-  "releaseNotes": "Adia as rotas de hoje até o Méli confirmar a conclusão, adiciona links do Méli e Google Maps e corrige a recuperação de frete e a contagem de visitas transferidas.",
+  "installerUrl": "https://github.com/ofmrmatte/MLDDS-Releases/releases/download/v4.1.24/MLDDS-4.1.24-Setup.exe",
+  "sha256": "2aa34be9801fc6e09cbbebb911a5f2662204a15a3bb0bb8bb22e8acb49f6a66d",
+  "signature": "2nMs673UpsAnjNzoSjr7TUlG1dlgJ73uAvSj32Vqm02s8g4DPVUkpxvSWn5sf0rs1w0gGh61z2VgM4ryP7+/kg==",
+  "releaseNotes": "O Cadastro Méli permite tentar apenas as minutas em revisão após parar ou concluir o lote. Corrige a identificação do formulário novo de Motoristas e a abertura de cadastros existentes. Inclui a regra de São Bartolomeu para Poços de Caldas.",
   "mandatory": false,
   "channel": "stable",
   "extensionVersionRequired": "2.0.13"
