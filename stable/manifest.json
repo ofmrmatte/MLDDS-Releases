@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": "4.1.25",
-  "releaseDate": "2026-11-30T17:05:53.6079614+00:00",
+  "version": "4.1.26",
+  "releaseDate": "2026-12-01T11:13:14.9342935+00:00",
   "minimumSupportedVersion": "3.0.0",
-  "installerUrl": "https://github.com/ofmrmatte/MLDDS-Releases/releases/download/v4.1.25/MLDDS-4.1.25-Setup.exe",
-  "sha256": "f15964b52adbc4f4343e673d0459ec6c7401017d73421ba862dd41b87b7af4f5",
-  "signature": "AnmHGTajPHx8pA8WMehxvv4eUkLjB3qbbb75aMz3QmfCCmhoo81IYoUdsn+GSaGLJTMQZwTdsk7UPZfrjZE/5Q==",
-  "releaseNotes": "Corrige a retomada e a continuidade do Cadastro Méli, o uso da UF comprovada no DDS em rota não realizada e a conferência de distritos no Maps. Inclui duas regras editáveis no catálogo local.",
+  "installerUrl": "https://github.com/ofmrmatte/MLDDS-Releases/releases/download/v4.1.26/MLDDS-4.1.26-Setup.exe",
+  "sha256": "3ebebbcc52c0466af05f5185c41e5f0b79dd70b3a402e5e25304228cc3d79b4e",
+  "signature": "C1IkfM5rusYdFhUJ9r6lGke2IJfh0hA9Q59RVq56n0bNEm5kfqiQJ6VpcQGwL7BfKHBoFPjfKKhv+PrPPwuYzw==",
+  "releaseNotes": "Corrige a confirmação da UF de bases numeradas. O catálogo do DDS é consultado pelo nome do município, e o projeto mantém seu nome completo para roteirização e frete.",
   "mandatory": false,
   "channel": "stable",
   "extensionVersionRequired": "2.0.13"
