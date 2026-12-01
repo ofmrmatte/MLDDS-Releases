@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "version": "4.1.26",
+  "releaseDate": "2026-12-01T11:13:14.9342935+00:00",
+  "minimumSupportedVersion": "3.0.0",
+  "installerUrl": "https://github.com/ofmrmatte/MLDDS-Releases/releases/download/v4.1.26/MLDDS-4.1.26-Setup.exe",
+  "sha256": "3ebebbcc52c0466af05f5185c41e5f0b79dd70b3a402e5e25304228cc3d79b4e",
+  "signature": "C1IkfM5rusYdFhUJ9r6lGke2IJfh0hA9Q59RVq56n0bNEm5kfqiQJ6VpcQGwL7BfKHBoFPjfKKhv+PrPPwuYzw==",
+  "releaseNotes": "Corrige a confirmação da UF de bases numeradas. O catálogo do DDS é consultado pelo nome do município, e o projeto mantém seu nome completo para roteirização e frete.",
+  "mandatory": false,
+  "channel": "stable",
+  "extensionVersionRequired": "2.0.13"
+}
