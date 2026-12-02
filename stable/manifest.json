@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": "4.1.26",
-  "releaseDate": "2026-12-01T11:13:14.9342935+00:00",
+  "version": "5.0.0",
+  "releaseDate": "2026-12-02T12:47:15.7297047+00:00",
   "minimumSupportedVersion": "3.0.0",
-  "installerUrl": "https://github.com/ofmrmatte/MLDDS-Releases/releases/download/v4.1.26/MLDDS-4.1.26-Setup.exe",
-  "sha256": "3ebebbcc52c0466af05f5185c41e5f0b79dd70b3a402e5e25304228cc3d79b4e",
-  "signature": "C1IkfM5rusYdFhUJ9r6lGke2IJfh0hA9Q59RVq56n0bNEm5kfqiQJ6VpcQGwL7BfKHBoFPjfKKhv+PrPPwuYzw==",
-  "releaseNotes": "Corrige a confirmação da UF de bases numeradas. O catálogo do DDS é consultado pelo nome do município, e o projeto mantém seu nome completo para roteirização e frete.",
+  "installerUrl": "https://github.com/ofmrmatte/MLDDS-Releases/releases/download/v5.0.0/AutoDDS-5.0.0-Setup.exe",
+  "sha256": "7f274d61ac4c724fafe2f23933292a017b614d794c0e9a39aa49eacc82f385e8",
+  "signature": "wbq7LpuSYhFa+XqV6+daCRDSifGhSbNZIdEcfk2x2lqbpeiGR6dR/srIGc7VKc16pDX/2KpuWWf+kaivz4cjgA==",
+  "releaseNotes": "AutoDDS 5.0.0 apresenta a nova marca e o login oficial do Méli na tela inicial. Logo e ícones foram preparados para manter a nitidez em diferentes tamanhos. Corrige a retomada da Frota com formulário comprovadamente livre e restringe a sincronização operacional às regras. Mantém a confirmação de identidade quando a janela de Operação é recriada.",
   "mandatory": false,
   "channel": "stable",
   "extensionVersionRequired": "2.0.13"
