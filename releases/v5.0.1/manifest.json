@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "version": "5.0.1",
+  "releaseDate": "2026-12-03T13:21:44.0598056+00:00",
+  "minimumSupportedVersion": "3.0.0",
+  "installerUrl": "https://github.com/ofmrmatte/MLDDS-Releases/releases/download/v5.0.1/AutoDDS-5.0.1-Setup.exe",
+  "sha256": "55250cd81c7640b91299726c5fb63789607d3ec78ffe20e5caa1f59d04405559",
+  "signature": "tXxaV0Y4V82aa5z4EnNnB+F9bwJ6xEL2k/1eQwnxK5OqaooW/I1Tlme/+i4kPvzFDyq5GVHtdg6FjEmQwtENiA==",
+  "releaseNotes": "O Cadastro Méli preserva o motorista vinculado, cadastra a placa compartilhada uma vez na Frota e vincula a placa nas demais minutas.",
+  "mandatory": false,
+  "channel": "stable",
+  "extensionVersionRequired": "2.0.13"
+}
