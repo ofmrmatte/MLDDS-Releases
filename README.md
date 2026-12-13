@@ -1,6 +1,6 @@
-# MLDDS Releases
+# AutoDDS Releases
 
-Canal público oficial de distribuição do MLDDS.
+Canal público oficial de distribuição do AutoDDS.
 
 Este repositório contém somente artefatos e metadados necessários para instalação e atualização. Código-fonte, regras operacionais internas e configurações de ambiente permanecem no repositório privado de desenvolvimento.
 
@@ -46,7 +46,7 @@ Antes de promover uma nova versão para `stable`, confirme:
 Exemplo de conferência de SHA-256 no Windows:
 
 ```powershell
-Get-FileHash .\MLDDS-Setup.exe -Algorithm SHA256
+Get-FileHash .\AutoDDS-Setup.exe -Algorithm SHA256
 ```
 
 O nome local do instalador pode variar; compare o hash calculado com o valor do manifesto da release correspondente.
@@ -57,7 +57,7 @@ A extensão Chrome não deve ser considerada atualizada apenas porque o aplicati
 
 ## O que não deve entrar neste repositório
 
-- código-fonte do MLDDS;
+- código-fonte do AutoDDS;
 - credenciais;
 - chaves privadas de assinatura;
 - logs operacionais reais;
@@ -66,3 +66,7 @@ A extensão Chrome não deve ser considerada atualizada apenas porque o aplicati
 - builds não homologados apresentados como estáveis.
 
 O repositório de desenvolvimento permanece privado; este repositório funciona apenas como canal público e auditável de distribuição.
+
+## Licença
+
+O AutoDDS é um software proprietário. Consulte a [licença privada de uso](LICENSE).
